@@ -1,0 +1,10 @@
+{
+  "name": "oop",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "keywords": ["oop", "object-oriented programming", "library management"],
+  "author": "Gustavo Martins<gustavosm994@gmail.com>",
+  "license": "ISC",
+  "packageManager": "pnpm@10.12.4"
+}
